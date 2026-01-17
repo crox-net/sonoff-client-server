@@ -1,0 +1,6 @@
+{
+    "wifi_ssid": "YOUR_WIFI_SSID",
+    "wifi_password": "YOUR_WIFI_PASSWORD",
+    "server_url": "http://your-server.com/th10/",
+    "poll_interval_seconds": 60
+}
